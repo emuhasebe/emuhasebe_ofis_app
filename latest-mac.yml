@@ -1,0 +1,11 @@
+version: 1.0.0
+files:
+  - url: emuhasebe-arsiv-1.0.0-arm64-mac.zip
+    sha512: MkVrjteZFJUJGL3XMHKrcJ5YJbIG2bGqbvsH/TB737AKJRD8FHUJqcoflj1efqX0DYgRx673FR3T2bm3Trgmnw==
+    size: 101936915
+  - url: emuhasebe-arsiv-1.0.0.dmg
+    sha512: yWk4IEkvxpjaiq3uJ7d26W5u0/gxffPzqi8JzXE8HkzGzUiBxwJ3xKihxkV8LzavJ/r7qhb0sJldPgHYRKgQPg==
+    size: 102699426
+path: emuhasebe-arsiv-1.0.0-arm64-mac.zip
+sha512: MkVrjteZFJUJGL3XMHKrcJ5YJbIG2bGqbvsH/TB737AKJRD8FHUJqcoflj1efqX0DYgRx673FR3T2bm3Trgmnw==
+releaseDate: '2026-05-08T13:00:42.453Z'
